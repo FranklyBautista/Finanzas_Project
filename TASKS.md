@@ -6,7 +6,7 @@ Se conserva `PLANIFICACION_PORTFOLIO_EVOLUTION.md` como especificación técnica
 
 - [x] Revisar planificación, stack, alcance, mínimos y tolerancia.
 - [x] Crear `REQUIREMENTS.md` con requisitos verificables.
-- [ ] Confirmar cesta inicial y pertenencia al NASDAQ-100.
+- [x] Confirmar cesta inicial y pertenencia al NASDAQ-100.
 - [ ] Crear issues correspondientes.
 
 ## Fase 1 — Inicialización y calidad
@@ -41,7 +41,7 @@ Se conserva `PLANIFICACION_PORTFOLIO_EVOLUTION.md` como especificación técnica
 ## Fase 7 — Validación
 
 - [x] Pruebas unitarias y E2E inicial.
-- [ ] Completar E2E, accesibilidad, responsive y medición en preview.
+- [x] Completar E2E, accesibilidad, responsive y medición en preview.
 
 ## Fase 8 — CI/CD
 
