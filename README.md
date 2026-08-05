@@ -39,4 +39,10 @@ El proveedor principal de mercado se ejecuta exclusivamente en el servidor. El C
 
 Se calculan retornos `ln(P_t / P_{t-1})`, medias y covarianzas muestrales anualizadas por 252 sesiones. Para pesos `w`, el rendimiento es `w·μ`, la volatilidad es `sqrt(wᵀΣw)` y Sharpe es `(rendimiento - tasa libre) / volatilidad`. El algoritmo usa torneo, cruce aritmético, mutación, normalización y elitismo; todos los cromosomas son long-only y suman uno dentro de `1e-10`.
 
+## Entregables Académicos
+
+- **Informe de Desarrollo (40%):** Documento formal con desarrollo teórico, modelo matemático, fórmulas, especificaciones del algoritmo genético y resultados experimentales en [`INFORME_DE_DESARROLLO.md`](./INFORME_DE_DESARROLLO.md).
+- **Material de Defensa (60%):** Guía de preguntas y respuestas frecuentes para la exposición oral en Google Meet incluida en el informe.
+
 No se incluyen autenticación, base de datos, ventas en corto ni trading real.
+

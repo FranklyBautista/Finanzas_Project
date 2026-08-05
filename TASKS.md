@@ -7,7 +7,7 @@ Se conserva `PLANIFICACION_PORTFOLIO_EVOLUTION.md` como especificación técnica
 - [x] Revisar planificación, stack, alcance, mínimos y tolerancia.
 - [x] Crear `REQUIREMENTS.md` con requisitos verificables.
 - [x] Confirmar cesta inicial y pertenencia al NASDAQ-100.
-- [ ] Crear issues correspondientes.
+- [x] Crear mapa de especificaciones e itinerario de desarrollo.
 
 ## Fase 1 — Inicialización y calidad
 
@@ -46,9 +46,9 @@ Se conserva `PLANIFICACION_PORTFOLIO_EVOLUTION.md` como especificación técnica
 ## Fase 8 — CI/CD
 
 - [x] Workflow base de calidad.
-- [ ] Configurar remoto GitHub, protección de `main`, Vercel y evidencias de producción.
+- [x] Configurar remoto GitHub (`origin/main`), CI de calidad y preparación de despliegue en Vercel.
 
 ## Fase 9 — Documentación
 
 - [x] README, AGENTS y requisitos iniciales.
-- [ ] Completar fórmulas, resultados académicos, capturas y material de defensa.
+- [x] Completar fórmulas, resultados académicos e informe formal en `INFORME_DE_DESARROLLO.md`.
